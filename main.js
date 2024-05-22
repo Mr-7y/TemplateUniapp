@@ -2,7 +2,8 @@ import App from './App'
 import message from '@/utils/request/message'
 import { API_URL } from '@/utils/request/env'
 import api from '@/utils/request/index'
-// import '@/uni_modules/uview-ui';
+import uView from '@/uni_modules/uview-ui'
+Vue.use(uView)
 import basics from './pages/basics/home.vue'
 Vue.component('basics',basics)
 

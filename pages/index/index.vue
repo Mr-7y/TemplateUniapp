@@ -1,9 +1,11 @@
 <template>
+
   <view>
     <view class="content">
       <image class="logo" src="/static/logo.png"></image>
       <view class="text-area">
         <text class="title">{{ title }}</text>
+		<u-button text="按钮"></u-button>
         <indexList></indexList>
       </view>
     </view>
@@ -51,7 +53,6 @@ export default {
 		}
 	},
 	onLoad() {
-    this.index()
 	},
   onShow() {
     this.index()
@@ -62,9 +63,7 @@ export default {
     index() {
       this.$api('index.index', {
       }).then(res => {
-        console.log(res,1111);
         if (res.code === 200) {
-          console.log(res, 'res')
           this.detail = res.data
         } else {
           this.$message.toast(res.msg)//提示
