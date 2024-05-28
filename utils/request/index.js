@@ -36,7 +36,6 @@ export default function api(url, data = {}, showToast = true) {
 						}
 					}
 				});
-				throw ('暂未登录,已阻止此次API请求~');
 			}
 		}
 		if (uni.getStorageSync('token')) {

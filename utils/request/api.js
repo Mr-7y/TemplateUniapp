@@ -6,7 +6,7 @@ export default {
 	index: {
 		index:{
 			url:"/index.php/index",
-			auth: false,
+			auth: true,
 			method: 'GET',
 		},
 		picList:{

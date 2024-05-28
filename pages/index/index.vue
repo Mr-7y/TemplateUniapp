@@ -4,10 +4,11 @@
     <view class="content">
       <image class="logo" src="/static/logo.png"></image>
       <view class="text-area">
-        <text class="title">{{ title }}</text>
-		<u-button text="按钮"></u-button>
+        <text class="title">{{detail.key}}</text>
         <indexList></indexList>
       </view>
+      <u-button text="按钮"></u-button>
+
     </view>
     <basics v-if="PageCur=='basics'"></basics>
     <components v-if="PageCur=='component'"></components>
@@ -48,7 +49,7 @@ export default {
 	data() {
 		return {
 			ApiUrl: this.$API_URL,
-			title: 'Hello',
+			detail: [],
       PageCur: 'basics'
 		}
 	},
@@ -56,8 +57,6 @@ export default {
 	},
   onShow() {
     this.index()
-    // this.picList()
-
   },
 	methods: {
     index() {
