@@ -1,0 +1,45 @@
+{
+  "name": "uniapp-scaffold",
+  "version": "1.0.0",
+  "description": "UniApp 项目脚手架，集成 ColorUI 和 uView UI",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "dev:mp-alipay": "uni -p mp-alipay",
+    "dev:mp-baidu": "uni -p mp-baidu",
+    "dev:mp-toutiao": "uni -p mp-toutiao",
+    "dev:app-plus": "uni -p app-plus",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "build:mp-alipay": "uni build -p mp-alipay",
+    "build:mp-baidu": "uni build -p mp-baidu",
+    "build:mp-toutiao": "uni build -p mp-toutiao",
+    "build:app-plus": "uni build -p app-plus"
+  },
+  "keywords": [
+    "uniapp",
+    "vue",
+    "colorui",
+    "uview"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "2.0.0-4020920240930001",
+    "@dcloudio/vue-cli-plugin-hbuilderx": "2.0.0-4020920240930001",
+    "@dcloudio/vue-cli-plugin-uni": "2.0.0-4020920240930001",
+    "@dcloudio/vue-cli-plugin-uni-optimize": "2.0.0-4020920240930001",
+    "@dcloudio/webpack-uni-mp-loader": "2.0.0-4020920240930001",
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "sass": "^1.32.0",
+    "sass-loader": "^10.0.0",
+    "vue-template-compiler": "^2.6.14"
+  },
+  "browserslist": [
+    "Android >= 4.4",
+    "ios >= 9"
+  ]
+}
